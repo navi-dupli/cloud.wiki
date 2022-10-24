@@ -6,5 +6,5 @@
 
 [Descargar documento Datos ejecuciones Escenario #2.xlsx](https://github.com/navi-dupli/cloud/files/9848054/Datos.ejecuciones.Escenario.2.xlsx)
 
-### Script ejecución escenarios
-[Descargar script ejecución escenarios Test Plan.zip](https://github.com/navi-dupli/cloud/files/9848057/Test.Plan.zip)
+### Recursos ejecución escenarios
+[Descargar recursos ejecución escenarios](https://drive.google.com/file/d/1OLyDouZ-pc9kunlLmpSloBNEKkPsrp8u/view?usp=sharing)
