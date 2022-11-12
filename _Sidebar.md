@@ -13,3 +13,11 @@
 * [Sustentación](Sustentación-entrega-2)
 
 ***
+
+#### Entrega 3
+* [Proyecto 1 entrega 3 - Arquitectura, conclusiones y consideraciones](Proyecto-1-entrega-3-Arquitectura,-conclusiones-y-consideraciones)
+* [Documento plan de pruebas](Documento-plan-de-pruebas-entrega-3)
+* [Escenario y Pruebas de Estrés API REST y Batch](Escenario-y-Pruebas-de-Estrés-API-REST-y-Batch-entrega-3)
+* [Sustentación](Sustentación-entrega-3)
+
+***
